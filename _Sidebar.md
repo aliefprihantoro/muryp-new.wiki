@@ -1,1 +1,1 @@
-[folder Tes folder](folder/Tes-folder.md)
+[folder Tes folder](/folder/Tes-folder.md)
